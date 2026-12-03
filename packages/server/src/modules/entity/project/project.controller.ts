@@ -1,5 +1,5 @@
 // NestJS
-import { Body, Controller, Get, Post, Query } from '@nestjs/common';
+import { Body, Controller, Delete, Get, Post, Query } from '@nestjs/common';
 // Services
 import { ProjectServices } from './services';
 // E
@@ -16,6 +16,11 @@ export class ProjectController {
   @Get()
   getProjects(@Query() params: GetProjectsQueryParams) {
     return this.projectServices.getProjects(params);
+  }
+
+  @Delete('reset')
+  deleteProjects() {
+    return this.projectServices.deleteProjects();
   }
 
   @Post('create')

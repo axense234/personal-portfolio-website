@@ -16,7 +16,7 @@ import {
   useGetWindowWidth,
 } from "@/hooks";
 // Data
-import { entityViewImagesImageAlt } from "@/data";
+import { entityViewImagesImageAlt, entityViewImagesPlaceholder } from "@/data";
 // Icons
 import { FaWindowClose } from "react-icons/fa";
 
@@ -34,23 +34,21 @@ const EntityViewImages: FC<EntityViewImagesProps> = ({
     windowWidth || 1800, // -> not the best way of doing things but ya know
   );
 
-  const imageUsed = currentEntityImage || images[0];
-
   const [isMouseOverImage, setIsMouseOverImage] = useState<boolean>(false);
   const [showDetailsOverlay, setShowDetailsOverlay] = useState<boolean>(false);
 
   const [currentEntityImageLocal, setCurrentEntityImageLocal] =
-    useState<string>(images[0]);
+    useState<string>(images[0] ? images[0] : entityViewImagesPlaceholder);
 
-  const currentEntityImageUsed = currentEntityImage
-    ? currentEntityImage
-    : currentEntityImageLocal;
+  const currentEntityImageUsed =
+    (currentEntityImage ? currentEntityImage : currentEntityImageLocal) ||
+    entityViewImagesPlaceholder;
 
   const setCurrentEntityImageUsed = setCurrentEntityImage
     ? setCurrentEntityImage
     : setCurrentEntityImageLocal;
 
-  if (!imageUsed) {
+  if (!currentEntityImageUsed) {
     return <div>loading image</div>;
   }
 

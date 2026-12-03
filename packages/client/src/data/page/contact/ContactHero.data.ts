@@ -4,7 +4,7 @@ export const contactPageHeroSectionData: CommonPageHeroSectionDataType = {
   title: "Contact Me",
   subtitle: "communication",
   desc: "I am a romanian student passionate about web development. Feel free to contact me for any type of project related reason or just for the fun of it I guess.",
-  image: "/misc/placeholder.jpg",
+  image: "/misc/m2.jpg",
   buttons: [
     {
       id: 1,

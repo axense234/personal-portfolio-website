@@ -1,5 +1,7 @@
 import { SectionDataType } from "@/core/types";
 
+export const aboutPageAboutMeWhoAmIImageSrc = "/misc/m3.jpg";
+
 export const aboutPageAboutMeSectionData: SectionDataType = {
   title: "Who am I?",
   paragraphs: [

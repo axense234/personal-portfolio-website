@@ -3,6 +3,7 @@ import { Module } from '@nestjs/common';
 // Services
 import {
   CreateProjectService,
+  DeleteProjectsService,
   GetProjectsService,
   InjectProjectsService,
   ProjectServices,
@@ -16,6 +17,7 @@ import { ProjectController } from './project.controller';
     GetProjectsService,
     CreateProjectService,
     InjectProjectsService,
+    DeleteProjectsService,
   ],
   controllers: [ProjectController],
 })

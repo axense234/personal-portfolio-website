@@ -3,6 +3,7 @@ import { Injectable } from '@nestjs/common';
 // Shared package <3
 import {
   CreateProjectResponse,
+  DeleteProjectsResponse,
   GetProjectsQueryParams,
   GetProjectsResponse,
   InjectProjectsQueryParams,
@@ -13,6 +14,7 @@ import {
 import { CreateProjectService } from './createProject.service';
 import { GetProjectsService } from './getProjects.service';
 import { InjectProjectsService } from './injectProjects.service';
+import { DeleteProjectsService } from './deleteProjects.service';
 
 @Injectable()
 export class ProjectServices {
@@ -20,6 +22,7 @@ export class ProjectServices {
     private createProjectService: CreateProjectService,
     private getProjectsService: GetProjectsService,
     private insertProjectsService: InjectProjectsService,
+    private deleteProjectsService: DeleteProjectsService,
   ) {}
 
   async getProjects(
@@ -36,5 +39,9 @@ export class ProjectServices {
     params: InjectProjectsQueryParams,
   ): Promise<InjectProjectsResponse> {
     return await this.insertProjectsService.injectProjects(params);
+  }
+
+  async deleteProjects(): Promise<DeleteProjectsResponse> {
+    return await this.deleteProjectsService.deleteProjects();
   }
 }

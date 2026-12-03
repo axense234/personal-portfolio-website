@@ -98,7 +98,7 @@ export const featuredProjectsCreateData: ProjectCreateInput[] = [
           {
             image_src:
               'https://res.cloudinary.com/birthdayreminder/image/upload/v1773144629/Personal%20Website/hsa/scoala_intre_viziune_si_misiune_premiul_2_tcl0ff.jpg',
-            desc: 'Second Place at “Scoala Intre Viziune si Misiune - 10th edition - web section 2023”, county stage ',
+            desc: 'Second Place at “Scoala Intre Viziune si Misiune - 10th edition - web section 2023”, county stage',
           },
           {
             image_src:

@@ -8,6 +8,7 @@ import LinkButton from "@/components/shared/LinkButton";
 // Data
 import {
   aboutPageAboutMeSectionData,
+  aboutPageAboutMeWhoAmIImageSrc,
   imagePlaceholderTextAlt,
   imagePlaceholderTextSrc,
   imagePlaceholderTextTitle,
@@ -16,11 +17,10 @@ import {
 import { useGetWindowWidth } from "@/hooks";
 // Translations
 import { useTranslations } from "next-intl";
-// Types
-import { SectionDataType } from "@/core/types";
 // Transitions
 import { useInView } from "react-intersection-observer";
 import usePopInAnimation from "@/hooks/general/usePopInTransition";
+// Helpers
 import { translateGivenSectionDataType } from "@/helpers";
 
 const AboutMe = () => {
@@ -59,7 +59,7 @@ const AboutMe = () => {
     >
       <Image
         alt={imagePlaceholderTextAlt}
-        src={imagePlaceholderTextSrc}
+        src={aboutPageAboutMeWhoAmIImageSrc}
         width={400}
         height={400}
         title={imagePlaceholderTextTitle}

@@ -4,7 +4,7 @@ export const homePageHeroSectionData: CommonPageHeroSectionDataType = {
   title: "Comănescu Andrei",
   subtitle: "Web Developer",
   desc: "My name is Comănescu Andrei, I am a romanian student currently attending the Faculty of Mathematics and Computer Science at Babes-Bolyai University, studying Computer Science in English as an undergraduate.",
-  image: "/misc/placeholder.jpg",
+  image: "/misc/m2.jpg",
   buttons: [
     {
       id: 1,

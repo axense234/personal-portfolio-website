@@ -8,7 +8,11 @@ import IconComponent from "../../IconComponent";
 // SCSS
 import projectExternalsStyles from "@/scss/components/shared/entity/project/ProjectExternals.module.scss";
 // Data
-import { projectExternalsDocsIconSrc, websiteLogoPlaceholder } from "@/data";
+import {
+  projectExternalsDocsIconSrc,
+  projectExternalsGithubIconSrc,
+  websiteLogoPlaceholder,
+} from "@/data";
 // Hooks
 import { useGetWindowWidth } from "@/hooks";
 // Translations
@@ -31,7 +35,7 @@ const ProjectExternals: FC<Project> = ({
       {github_url && (
         <IconComponent
           dest={github_url}
-          icon_src={projectExternalsDocsIconSrc}
+          icon_src={projectExternalsGithubIconSrc}
           label={translations("githubLabel", { name })}
           height={iconSize}
           id=""

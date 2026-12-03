@@ -12,7 +12,10 @@
     "prepare": "npm run build"
   },
   "peerDependencies": {
-    "typescript": "^5",
-    "@prisma/client": "^7.4.2"
+    "@prisma/client": "^7.4.2",
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "http-status-codes": "^2.3.0"
   }
 }
